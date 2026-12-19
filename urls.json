@@ -1,0 +1,9 @@
+{
+    "urls": [
+        "https://google.com",
+        "https://github.com",
+        "https://youtube.com",
+        "https://httpbin.org/status/404",
+        "https://httpbin.org/status/503"
+    ]
+}
